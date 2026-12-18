@@ -4,7 +4,7 @@
 
 A community-driven yearbook celebrating the people behind KServe.
 
-[Discover your year →](https://kserve.github.io/kserve-yearbook/)
+[Discover your year →](https://kserve.github.io/yearbook/)
 
 ## Features
 
